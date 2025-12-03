@@ -1,0 +1,15 @@
+D:\工作文档\自定义组件\CustomControl\ModbusServerDemo\bin\Debug\ModbusServerDemo.exe.config
+D:\工作文档\自定义组件\CustomControl\ModbusServerDemo\bin\Debug\ModbusServerDemo.exe
+D:\工作文档\自定义组件\CustomControl\ModbusServerDemo\bin\Debug\ModbusServerDemo.pdb
+D:\工作文档\自定义组件\CustomControl\ModbusServerDemo\bin\Debug\CustomTools.dll
+D:\工作文档\自定义组件\CustomControl\ModbusServerDemo\bin\Debug\Newtonsoft.Json.dll
+D:\工作文档\自定义组件\CustomControl\ModbusServerDemo\obj\Debug\ModbusServerDemo.csproj.AssemblyReference.cache
+D:\工作文档\自定义组件\CustomControl\ModbusServerDemo\obj\Debug\ModbusServerDemo.Form1.resources
+D:\工作文档\自定义组件\CustomControl\ModbusServerDemo\obj\Debug\ModbusServerDemo.Properties.Resources.resources
+D:\工作文档\自定义组件\CustomControl\ModbusServerDemo\obj\Debug\ModbusServerDemo.RegisterControl.resources
+D:\工作文档\自定义组件\CustomControl\ModbusServerDemo\obj\Debug\ModbusServerDemo.csproj.GenerateResource.cache
+D:\工作文档\自定义组件\CustomControl\ModbusServerDemo\obj\Debug\ModbusServerDemo.csproj.CoreCompileInputs.cache
+D:\工作文档\自定义组件\CustomControl\ModbusServerDemo\obj\Debug\ModbusServerDemo.exe
+D:\工作文档\自定义组件\CustomControl\ModbusServerDemo\obj\Debug\ModbusServerDemo.pdb
+D:\工作文档\自定义组件\CustomControl\ModbusServerDemo\obj\Debug\ModbusSe.2415E893.Up2Date
+D:\工作文档\自定义组件\CustomControl\ModbusServerDemo\bin\Debug\CustomTools.pdb

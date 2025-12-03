@@ -1,0 +1,8 @@
+is_global = true
+build_property.RootNamespace = CustomTools
+build_property.ProjectDir = D:\内部工具开发\自定义组件\CustomControl\CustomTools\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.CsWinRTUseWindowsUIXamlProjections = false
+build_property.EffectiveAnalysisLevelStyle = 
+build_property.EnableCodeStyleSeverity = 

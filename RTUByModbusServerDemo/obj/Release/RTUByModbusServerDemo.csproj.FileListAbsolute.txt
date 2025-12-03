@@ -1,0 +1,15 @@
+D:\工作文档\自定义组件\CustomControl\RTUByModbusServerDemo\obj\Release\RTUByModbusServerDemo.csproj.AssemblyReference.cache
+D:\工作文档\自定义组件\CustomControl\RTUByModbusServerDemo\obj\Release\ModbusServerDemo.Form1.resources
+D:\工作文档\自定义组件\CustomControl\RTUByModbusServerDemo\obj\Release\RTUByModbusServerDemo.Properties.Resources.resources
+D:\工作文档\自定义组件\CustomControl\RTUByModbusServerDemo\obj\Release\ModbusServerDemo.RegisterControl.resources
+D:\工作文档\自定义组件\CustomControl\RTUByModbusServerDemo\obj\Release\RTUByModbusServerDemo.csproj.GenerateResource.cache
+D:\工作文档\自定义组件\CustomControl\RTUByModbusServerDemo\obj\Release\RTUByModbusServerDemo.csproj.CoreCompileInputs.cache
+D:\工作文档\自定义组件\CustomControl\RTUByModbusServerDemo\bin\Release\RTUByModbusServerDemo.exe.config
+D:\工作文档\自定义组件\CustomControl\RTUByModbusServerDemo\bin\Release\RTUByModbusServerDemo.exe
+D:\工作文档\自定义组件\CustomControl\RTUByModbusServerDemo\bin\Release\RTUByModbusServerDemo.pdb
+D:\工作文档\自定义组件\CustomControl\RTUByModbusServerDemo\bin\Release\CustomTools.dll
+D:\工作文档\自定义组件\CustomControl\RTUByModbusServerDemo\bin\Release\Newtonsoft.Json.dll
+D:\工作文档\自定义组件\CustomControl\RTUByModbusServerDemo\bin\Release\CustomTools.pdb
+D:\工作文档\自定义组件\CustomControl\RTUByModbusServerDemo\obj\Release\RTUByMod.EE41AC29.Up2Date
+D:\工作文档\自定义组件\CustomControl\RTUByModbusServerDemo\obj\Release\RTUByModbusServerDemo.exe
+D:\工作文档\自定义组件\CustomControl\RTUByModbusServerDemo\obj\Release\RTUByModbusServerDemo.pdb

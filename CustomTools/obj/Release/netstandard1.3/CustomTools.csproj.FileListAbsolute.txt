@@ -1,0 +1,5 @@
+D:\工作文档\自定义组件\CustomControl\CustomTools\obj\Release\netstandard1.3\CustomTools.csproj.AssemblyReference.cache
+D:\工作文档\自定义组件\CustomControl\CustomTools\obj\Release\netstandard1.3\CustomTools.GeneratedMSBuildEditorConfig.editorconfig
+D:\工作文档\自定义组件\CustomControl\CustomTools\obj\Release\netstandard1.3\CustomTools.AssemblyInfoInputs.cache
+D:\工作文档\自定义组件\CustomControl\CustomTools\obj\Release\netstandard1.3\CustomTools.AssemblyInfo.cs
+D:\工作文档\自定义组件\CustomControl\CustomTools\obj\Release\netstandard1.3\CustomTools.csproj.CoreCompileInputs.cache

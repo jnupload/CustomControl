@@ -1,0 +1,57 @@
+D:\工作文档\自定义组件\CustomControl\TimedFlushControl\bin\Release\TimedFlushControls.dll
+D:\工作文档\自定义组件\CustomControl\TimedFlushControl\bin\Release\CustomTools.dll
+D:\工作文档\自定义组件\CustomControl\TimedFlushControl\bin\Release\Newtonsoft.Json.dll
+D:\工作文档\自定义组件\CustomControl\TimedFlushControl\obj\Release\CustomControl.Properties.Resources.resources
+D:\工作文档\自定义组件\CustomControl\TimedFlushControl\obj\Release\TimedFlushControls.csproj.GenerateResource.cache
+D:\工作文档\自定义组件\CustomControl\TimedFlushControl\obj\Release\TimedFlushControls.csproj.CoreCompileInputs.cache
+D:\工作文档\自定义组件\CustomControl\TimedFlushControl\obj\Release\TimedFlushControls.dll
+D:\工作文档\自定义组件\CustomControl\TimedFlushControl\obj\Release\TimedFlushControls.csproj.AssemblyReference.cache
+D:\工作文档\自定义组件\CustomControl_\TimedFlushControl\bin\Release\TimedFlushControls.dll
+D:\工作文档\自定义组件\CustomControl_\TimedFlushControl\bin\Release\CustomTools.dll
+D:\工作文档\自定义组件\CustomControl_\TimedFlushControl\bin\Release\Newtonsoft.Json.dll
+D:\工作文档\自定义组件\CustomControl_\TimedFlushControl\obj\Release\TimedFlushControls.csproj.AssemblyReference.cache
+D:\工作文档\自定义组件\CustomControl_\TimedFlushControl\obj\Release\CustomControl.Properties.Resources.resources
+D:\工作文档\自定义组件\CustomControl_\TimedFlushControl\obj\Release\TimedFlushControls.csproj.GenerateResource.cache
+D:\工作文档\自定义组件\CustomControl_\TimedFlushControl\obj\Release\TimedFlushControls.csproj.CoreCompileInputs.cache
+D:\工作文档\自定义组件\CustomControl_\TimedFlushControl\obj\Release\TimedFlushControls.csproj.CopyComplete
+D:\工作文档\自定义组件\CustomControl_\TimedFlushControl\obj\Release\TimedFlushControls.dll
+D:\Program\CustomControl\TimedFlushControl\bin\Release\TimedFlushControls.dll
+D:\Program\CustomControl\TimedFlushControl\bin\Release\CustomTools.dll
+D:\Program\CustomControl\TimedFlushControl\bin\Release\Newtonsoft.Json.dll
+D:\Program\CustomControl\TimedFlushControl\obj\Release\TimedFlushControls.csproj.AssemblyReference.cache
+D:\Program\CustomControl\TimedFlushControl\obj\Release\CustomControl.Properties.Resources.resources
+D:\Program\CustomControl\TimedFlushControl\obj\Release\TimedFlushControls.csproj.GenerateResource.cache
+D:\Program\CustomControl\TimedFlushControl\obj\Release\TimedFlushControls.csproj.CoreCompileInputs.cache
+D:\Program\CustomControl\TimedFlushControl\obj\Release\TimedFlushControls.csproj.CopyComplete
+D:\Program\CustomControl\TimedFlushControl\obj\Release\TimedFlushControls.dll
+D:\工作文档\自定义组件\CustomControlNet\TimedFlushControl\bin\Release\TimedFlushControls.dll
+D:\工作文档\自定义组件\CustomControlNet\TimedFlushControl\bin\Release\CustomTools.dll
+D:\工作文档\自定义组件\CustomControlNet\TimedFlushControl\bin\Release\Newtonsoft.Json.dll
+D:\工作文档\自定义组件\CustomControlNet\TimedFlushControl\bin\Release\CustomTools.pdb
+D:\工作文档\自定义组件\CustomControlNet\TimedFlushControl\obj\Release\TimedFlushControls.csproj.AssemblyReference.cache
+D:\工作文档\自定义组件\CustomControlNet\TimedFlushControl\obj\Release\CustomControl.Properties.Resources.resources
+D:\工作文档\自定义组件\CustomControlNet\TimedFlushControl\obj\Release\TimedFlushControls.csproj.GenerateResource.cache
+D:\工作文档\自定义组件\CustomControlNet\TimedFlushControl\obj\Release\TimedFlushControls.csproj.CoreCompileInputs.cache
+D:\工作文档\自定义组件\CustomControlNet\TimedFlushControl\obj\Release\TimedFlu.274BB77C.Up2Date
+D:\工作文档\自定义组件\CustomControlNet\TimedFlushControl\obj\Release\TimedFlushControls.dll
+D:\工作文档\自定义组件\CustomControl\TimedFlushControl\obj\Release\TimedFlu.274BB77C.Up2Date
+D:\工作文档\BL XR-903CR X射线90kV_ASCII通信\L11831Test - 2024.11.19\TimedFlushControl\bin\Release\TimedFlushControls.dll
+D:\工作文档\BL XR-903CR X射线90kV_ASCII通信\L11831Test - 2024.11.19\TimedFlushControl\bin\Release\CustomTools.dll
+D:\工作文档\BL XR-903CR X射线90kV_ASCII通信\L11831Test - 2024.11.19\TimedFlushControl\bin\Release\Newtonsoft.Json.dll
+D:\工作文档\BL XR-903CR X射线90kV_ASCII通信\L11831Test - 2024.11.19\TimedFlushControl\obj\Release\TimedFlushControls.csproj.AssemblyReference.cache
+D:\工作文档\BL XR-903CR X射线90kV_ASCII通信\L11831Test - 2024.11.19\TimedFlushControl\obj\Release\CustomControl.Properties.Resources.resources
+D:\工作文档\BL XR-903CR X射线90kV_ASCII通信\L11831Test - 2024.11.19\TimedFlushControl\obj\Release\TimedFlushControls.csproj.GenerateResource.cache
+D:\工作文档\BL XR-903CR X射线90kV_ASCII通信\L11831Test - 2024.11.19\TimedFlushControl\obj\Release\TimedFlushControls.csproj.CoreCompileInputs.cache
+D:\工作文档\BL XR-903CR X射线90kV_ASCII通信\L11831Test - 2024.11.19\TimedFlushControl\obj\Release\TimedFlushControls.csproj.CopyComplete
+D:\工作文档\BL XR-903CR X射线90kV_ASCII通信\L11831Test - 2024.11.19\TimedFlushControl\obj\Release\TimedFlushControls.dll
+D:\工作文档\自定义组件\CustomControl\TimedFlushControl\bin\Release\CustomTools.pdb
+D:\内部工具开发\自定义组件\CustomControl\TimedFlushControl\bin\Release\TimedFlushControls.dll
+D:\内部工具开发\自定义组件\CustomControl\TimedFlushControl\bin\Release\CustomTools.dll
+D:\内部工具开发\自定义组件\CustomControl\TimedFlushControl\bin\Release\Newtonsoft.Json.dll
+D:\内部工具开发\自定义组件\CustomControl\TimedFlushControl\bin\Release\CustomTools.pdb
+D:\内部工具开发\自定义组件\CustomControl\TimedFlushControl\obj\Release\TimedFlushControls.csproj.AssemblyReference.cache
+D:\内部工具开发\自定义组件\CustomControl\TimedFlushControl\obj\Release\CustomControl.Properties.Resources.resources
+D:\内部工具开发\自定义组件\CustomControl\TimedFlushControl\obj\Release\TimedFlushControls.csproj.GenerateResource.cache
+D:\内部工具开发\自定义组件\CustomControl\TimedFlushControl\obj\Release\TimedFlushControls.csproj.CoreCompileInputs.cache
+D:\内部工具开发\自定义组件\CustomControl\TimedFlushControl\obj\Release\TimedFlu.274BB77C.Up2Date
+D:\内部工具开发\自定义组件\CustomControl\TimedFlushControl\obj\Release\TimedFlushControls.dll

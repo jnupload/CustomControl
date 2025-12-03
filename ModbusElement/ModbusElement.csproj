@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<TargetFrameworks>net452;net10.0-windows</TargetFrameworks>
+		<OutputType>Library</OutputType>
+		<RootNamespace>ModbusControl</RootNamespace>
+		<LangVersion>latest</LangVersion>
+		<UseWindowsForms>true</UseWindowsForms>
+		<CETCompat>false</CETCompat>
+		<!--<IsAotCompatible>true</IsAotCompatible>-->
+		<!--<IsToolboxSupportEnabled>true</IsToolboxSupportEnabled>-->
+	</PropertyGroup>
+	<ItemGroup>
+		<ProjectReference Include="..\CustomTools\CustomTools.csproj" />
+	</ItemGroup>
+	<ItemGroup>
+	  <EditorConfigFiles Remove="D:\内部工具开发\自定义组件\CustomControl\ModbusElement\.editorconfig" />
+	</ItemGroup>
+	<ItemGroup>
+	  <None Include="D:\内部工具开发\自定义组件\CustomControl\ModbusElement\.editorconfig" />
+	</ItemGroup>
+</Project>

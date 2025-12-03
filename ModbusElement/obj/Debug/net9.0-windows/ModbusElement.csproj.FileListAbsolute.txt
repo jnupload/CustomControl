@@ -1,0 +1,9 @@
+D:\工作文档\自定义组件\CustomControl\ModbusElement\obj\Debug\net9.0-windows\ModbusElement.csproj.AssemblyReference.cache
+D:\工作文档\自定义组件\CustomControl\ModbusElement\obj\Debug\net9.0-windows\ModbusControl.ModbusRTUMasterControl.resources
+D:\工作文档\自定义组件\CustomControl\ModbusElement\obj\Debug\net9.0-windows\ModbusControl.ModbusTCPClientControl.resources
+D:\工作文档\自定义组件\CustomControl\ModbusElement\obj\Debug\net9.0-windows\ModbusControl.Properties.Resources.resources
+D:\工作文档\自定义组件\CustomControl\ModbusElement\obj\Debug\net9.0-windows\ModbusElement.csproj.GenerateResource.cache
+D:\工作文档\自定义组件\CustomControl\ModbusElement\obj\Debug\net9.0-windows\ModbusElement.GeneratedMSBuildEditorConfig.editorconfig
+D:\工作文档\自定义组件\CustomControl\ModbusElement\obj\Debug\net9.0-windows\ModbusElement.AssemblyInfoInputs.cache
+D:\工作文档\自定义组件\CustomControl\ModbusElement\obj\Debug\net9.0-windows\ModbusElement.AssemblyInfo.cs
+D:\工作文档\自定义组件\CustomControl\ModbusElement\obj\Debug\net9.0-windows\ModbusElement.csproj.CoreCompileInputs.cache
